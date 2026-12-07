@@ -1,6 +1,7 @@
 # Roadmap Generator
 
 Roadmap Generator is a full-stack Next.js app for creating, revising, and storing personalized learning roadmaps. It uses PostgreSQL on Neon, JWT-based authentication, and Gemini-powered generation on the server side.
+<img width="832" height="1101" alt="system_architecture" src="https://github.com/user-attachments/assets/ddeb4bbc-b933-46e4-bca7-6db84e8c92e9" />
 
 ## Features
 
